@@ -35,3 +35,4 @@
 
 ## Bonus: 
 * Wave Form music playback
+* AWS to handle songs
