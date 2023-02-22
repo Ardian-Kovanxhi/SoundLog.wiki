@@ -38,7 +38,7 @@
 
 ### User Page
 
-* As a logged in user I would like to be able to view my profile name, picture, header image, uploaded songs, and likes all on one page (custom profile and header images as well as liked songs are bonus)
+* As a logged in user I would like to be able to view my profile name, picture, header image, uploaded songs, and likes all on one page
 
 
 ## Songs
@@ -49,7 +49,7 @@
   * When I'm on the new song page/form:
     * I can upload an mp3 file
     * I can write the song name. 
-    * I can upload an image for the song (bonus)
+    * I can upload an image for the song
     * I can edit (shorten) the song (bonus)
 
 
@@ -78,4 +78,4 @@
 ### Viewing Song
 
 * As a user I want to be able to play a song and view the comments
-* as a logged in user I want to be able to like, add a comment, or add a song to a playlist (all but comment are bonus)
+* as a logged in user I want to be able to like, add a comment, or add a song to a playlist
