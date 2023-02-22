@@ -48,7 +48,8 @@
 * As a logged in user, I want to be able to upload a new Song when I click the upload button in the navbar.
   * When I'm on the new song page/form:
     * I can upload an mp3 file
-    * I can write the song name. 
+    * I can write the song name
+    * I can write a description
     * I can upload an image for the song
     * I can edit (shorten) the song (bonus)
 
@@ -58,6 +59,7 @@
 * As a logged in user, I want to be able to see songs currently available on the website.
   * When I'm on the `/home`:
     * to play songs from the home page (bonus)
+  * Or click into a song to see more details
 
 ### Updating Songs
 
@@ -70,12 +72,28 @@
 
 ### Deleting Songs
 
-* As a logged in user, I want to be able to delete my Songs by clicking a Delete button on the `/songs/:songId/edit` page.
+* As a logged in user, I want to be able to delete my Songs by clicking a Delete button on the `/user/songs` page.
+
+## Comments
+
+### Writing Comments
+
+* As a logged in user I want to be able to Leave a comment on a song
+  * I can write text
+  * there is a timestamp of when the comment was posted
+  * There is a timestamp of the song when I post the comment (bonus)
+  * There is tag indicating if I was the creator of the song
+
+### Reading Comments
+
+* When I view a song I want to be able to see peoples thoughts on the song
+
+### Editing Comments
+(this isn't even a feature on the website but I couldn't think of another full CRUD feature that I was comfortable having as my main 2)
+
+* As a logged in user I would like to be able to edit the text in my comments
 
 
-## Viewing individual Songs
+### Deleting Comments
 
-### Viewing Song
-
-* As a user I want to be able to play a song and view the comments
-* as a logged in user I want to be able to like, add a comment, or add a song to a playlist
+* As a logged in user I would like to delete my comments when viewing the song the comment was left under via a button on the comment (with confirmation)
