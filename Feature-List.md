@@ -8,9 +8,12 @@
 
 ## Songs
 * Create Songs
+   * likely with aws
 * Read  Songs
 * Update Songs
 * Delete Songs
+### Progress bar
+* Play songs with progress bar
 
 ## Comments
 * Create Comment
@@ -18,11 +21,17 @@
 * Update Comment
 * Delete Comment
 
-## Progress bar
-* Play songs with progress bar
+## Playlists
+* Create Playlist
+* Read Playlist
+* Update Playlist
+* Delete Playlist
+
+## Likes
+* Create Like
+* Read Like
+* Delete like
+
 
 ## Bonus: 
-* Implement Amazon S3 for uploading songs files and user profile pictures
-* Song likes Create/Read/Delete
-* Playlist Create/Read/Delete
 * Wave Form music playback
