@@ -33,3 +33,9 @@
 * Read Playlist
 * Update Playlist
 * Delete Playlist
+
+## Playlist likes (still thinking about it)
+Would need to be it's own table of the database (otherwise confusion between songs and playlists is all but guaranteed)
+* Create Like
+* Read Like
+* Delete like
