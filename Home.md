@@ -1,11 +1,11 @@
-Welcome to the SoundCloud-Clone wiki!
+Welcome to the SoundLog wiki!
 
-# SoundCloud Clone
+# SoundLog
 
-## [Database Schema](https://github.com/Ardian-Kovanxhi/SoundCloud-Clone/wiki/Database-Schema)
+## [Database Schema](https://github.com/Ardian-Kovanxhi/SoundLog/wiki/Database-Schema)
 
-## [Feature List](https://github.com/Ardian-Kovanxhi/SoundCloud-Clone/wiki/Feature-List)
+## [Feature List](https://github.com/Ardian-Kovanxhi/SoundLog/wiki/Feature-List)
 
-## [User Stories](https://github.com/Ardian-Kovanxhi/SoundCloud-Clone/wiki/User-Stories)
+## [User Stories](https://github.com/Ardian-Kovanxhi/SoundLog/wiki/User-Stories)
 
-## [Wireframes](https://github.com/Ardian-Kovanxhi/SoundCloud-Clone/wiki/Wireframes)
+## [Wireframes](https://github.com/Ardian-Kovanxhi/SoundLog/wiki/Wireframes)
