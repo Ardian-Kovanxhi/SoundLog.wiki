@@ -8,7 +8,7 @@
 
 ## Songs
 * Create Songs
-   * likely with aws
+   * With AWS (S3)
 * Read  Songs
 * Update Songs
 * Delete Songs
