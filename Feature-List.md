@@ -14,6 +14,8 @@
 * Delete Songs
 ### Progress bar
 * Play songs with progress bar
+* Global play
+* Individual play bars for focused song pages and lists
 
 ## Comments
 * Create Comment
