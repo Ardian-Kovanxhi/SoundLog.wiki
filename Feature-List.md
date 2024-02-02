@@ -21,18 +21,15 @@
 * Update Comment
 * Delete Comment
 
-## Playlists
-* Create Playlist
-* Read Playlist
-* Update Playlist
-* Delete Playlist
-
 ## Likes
 * Create Like
 * Read Like
 * Delete like
 
+# In Development
 
-## Bonus: 
-* Wave Form music playback
-* AWS to handle songs
+## Playlists
+* Create Playlist
+* Read Playlist
+* Update Playlist
+* Delete Playlist
